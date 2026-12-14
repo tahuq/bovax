@@ -1,0 +1,4 @@
+[project]
+name = "bovax"
+version = "0.1.0"
+description = "Decimal sep checks for locale identifiers (python, single file, no dependencies)"
